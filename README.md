@@ -28,7 +28,7 @@ Finish Python project - Pending
 Buy groceries - Done
 Call mom - Pending
 
-text## Requirements
+## Requirements
 
 - Python 3.6 or higher
 
